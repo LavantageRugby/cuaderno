@@ -1,7 +1,7 @@
-# L'Avantage — Récord .es
+# L'Avantage — Cuaderno (.es)
 
-Registro público y verificable de pronósticos de rugby **a cuotas de casas con licencia en España (.es)**. Cada pick se **sella antes del evento** (commit-reveal) con prueba de hora permanente (OpenTimestamps) y se revela después con su resultado.
+Cuaderno público y verificable de pronósticos de rugby **a cuotas de casas con licencia en España (.es)**. Cada pick se **sella antes del evento** (commit-reveal) con prueba de hora permanente (OpenTimestamps) y se revela después con su resultado.
 
-Web: https://lavantagerugby.github.io/es · Verificar: `python3 herramientas/verificar.py`
+Web: https://lavantagerugby.github.io/cuaderno · Verificar: `python3 herramientas/verificar.py`
 
-Récord separado del [registro del sindicato](https://lavantagerugby.github.io) y del [cuaderno de análisis](https://lavantagerugby.github.io/cuaderno).
+Registro del sindicato (cuotas internacionales): https://lavantagerugby.github.io
